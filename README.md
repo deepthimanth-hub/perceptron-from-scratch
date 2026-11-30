@@ -1,4 +1,4 @@
-# perceptron-from-scratch
+**# perceptron-from-scratch
 Perceptron from Scratch: Classification and Regression
 
 CS601T: Deep Learning | Programming Assignment I | Group 29 | Autumn 2026
@@ -96,3 +96,4 @@ Bivariate regression: train and test %RMSE are nearly identical (23.94% vs. 24.1
 Acknowledgements
 
 Course: CS601T Deep Learning, Autumn 2026 (Programming Assignment I).
+**
